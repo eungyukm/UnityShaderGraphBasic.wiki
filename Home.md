@@ -5,5 +5,6 @@
 04. Water Shader    
 05. Math Basic      
 06. Toxic Waterfall     
-07. Visual Effect Graph Setting    
-08. Visual Effect Graph Intro
+07. Visual Effect Graph Setting       
+08. Visual Effect Graph Intro    
+09. Visual Effect Node     
