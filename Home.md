@@ -1,8 +1,9 @@
 목차
-01. 렌더링 파이프 라인
-02. Shader Graph UV
-03. Normal
-04. Water Shader
-05. Math Basic     
-06. Toxic Waterfall
-07. Visual Effect Graph
+01. 렌더링 파이프 라인     
+02. Shader Graph UV     
+03. Normal    
+04. Water Shader    
+05. Math Basic      
+06. Toxic Waterfall     
+07. Visual Effect Graph Setting    
+08. Visual Effect Graph Intro
