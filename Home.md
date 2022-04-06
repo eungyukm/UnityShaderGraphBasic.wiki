@@ -9,4 +9,5 @@
 08. Visual Effect Graph Intro    
 09. Visual Effect Node     
 10. Visual Effect Update Particle      
-11. Normal Node
+11. Normal Node      
+12. Vector Node       
