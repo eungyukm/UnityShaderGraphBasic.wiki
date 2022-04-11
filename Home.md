@@ -18,3 +18,4 @@
 17. Boat Attack Water Script
 18. Job System    
 19. Job 생성     
+20. Job 예약 및 종속성
